@@ -2,7 +2,14 @@
   "addons": {
     "books-for-goodreads@p43g": {
       "updates": [
-        { "version": "1.0.0", "update_link": "https://p43g-1.github.io/books-for-goodreads/books-for-goodreads-1.0.0.xpi" }
+        {
+          "version": "1.0.0",
+          "update_link": "https://p43g-1.github.io/books-for-goodreads/books-for-goodreads-1.0.0.xpi"
+        },
+        {
+          "version": "1.0.1",
+          "update_link": "https://p43g-1.github.io/books-for-goodreads/books-for-goodreads-1.0.1.xpi"
+        }
       ]
     }
   }
